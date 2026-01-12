@@ -1,0 +1,245 @@
+/* Universal styling for entire page to remove default padding and margin */
+* {
+  margin: 0;
+  padding: 0;
+}
+/* styling for button */
+.s5 button, .s9 button{
+   border: 2px solid #ffff00; 
+   border-radius: 5px; 
+   background-color: #ffff00; 
+   color: black;
+   font-weight: bold;
+    padding: 10px;
+}
+
+
+/* styling for section 1 */
+.s1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-image: url('images/cover-pic.jpg');
+    min-height: 700px;
+    width: 100%;
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+
+/* styling for section 2 */
+.s2{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.s2a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    text-align-last: center;
+    color: white;
+    margin: 20px;
+    padding: 15px;
+    background-position: center top;
+    background-size: cover;
+    max-width: 330px;
+    height: 300px;
+}
+
+
+/* styling for section 3 */
+.s3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 40px 20px 20px 20px;
+}
+
+
+/* styling for section 4 */
+.s4 {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* align-items: center; */
+
+}
+.s4a img{
+    max-width: 300px;
+    height: 200px;
+}
+.s4a {
+    max-width: 300px;
+    background-color: white;
+    padding: 20px;
+}
+.s4a p, .s4a h2{
+    max-width: 300px;
+}
+.s4a p{
+    text-align: justify;
+}
+
+
+/* styling for section 5 */
+.s5 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    color: white;
+    min-height: 400px;
+    min-width: 200px;
+    margin: 100px 50px;
+    padding: 20px;
+    background-image: url('images/imag-1.png');
+    background-size: cover;
+    background-position: center top;
+}
+
+
+/* styling for section 6 */
+.s6 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.s6a, .s6b, .s6c {
+    max-width: 300px;
+    padding: 20px;
+}
+.s6b{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.s6c img{
+    width: 200px;
+    height: 200px;
+    background-color: white;
+}
+.s6c{
+    padding: 20px;
+    /* height: 250px; */
+    background-color: white;
+}
+
+
+/* styling for section 7 */
+.s7 {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px 0px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.s7 p{
+    margin-top: 15px;
+}
+.s7a, .s7c{
+    max-width: 400px;    
+}
+.s7aa {
+    border: 1px solid antiquewhite;
+    margin: 20px;
+    padding: 30px;
+}
+.s7c {
+    background-color: antiquewhite;
+    height: auto;
+    padding: 40px 20px;
+    height: 300px;
+}
+
+/* styling for section 8 */
+.s8{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+    gap: 20px;
+}
+.s8a, .s8b{
+max-width: 350px;
+padding: 20px;
+}
+.s8a{
+    background-color: white;
+}
+
+/* styling for section 8 */
+.s9 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    color: white;
+    padding: 20px;
+    margin: 20px 0px 0px 0px;
+    background-color: #3e94da;
+    text-align: center;
+}
+
+/* styling for footer section */
+.fs{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 80px;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    background-color: #1e1d1d;
+    color: white;
+    line-height: 20px;
+}
+.fs h6, .fs h5{
+    color: #ffff00;
+}
+.fs_left,.fs_right{
+    max-width: 400px;
+    padding: 20px 50px;
+}
+.left_a{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+}
+.left_a a{
+    color :#ffff00;
+    font-weight: bold;
+    font-size: small;
+}
+
+
+/* styling for last line */
+.last {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 80px;
+    font-size: small;
+    background-color: #1e1d1d;
+    color: white;
+}
+
